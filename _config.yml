@@ -1,1 +1,6 @@
-title: "Junteng Liu"
+title                    : "Junteng Liu"
+name                     : &name "Junteng Liu"
+description              : &description "Junteng Liu's academic portfolio"
+url                      : https://FigureStonemason.github.io
+baseurl                  : "/LJT-Homepage"
+repository               : "FigureStonemason/LJT-Homepage"
